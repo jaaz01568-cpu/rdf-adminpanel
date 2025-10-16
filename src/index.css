@@ -1,0 +1,14 @@
+/* 🧩 Force white background before React fully loads */
+html, body, #root {
+  background-color: #ffffff !important;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* Optional: Smooth transition when page loads */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
